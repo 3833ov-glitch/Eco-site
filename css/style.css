@@ -180,3 +180,9 @@ article.post h2{margin:.2rem 0 .6rem}
 .post-note{font-size:.85rem;color:var(--muted);margin-top:.6rem}
 @media(max-width:40rem){nav.main{flex-basis:100%} nav.main ul{flex-wrap:wrap}}
 @media(max-width:40rem){nav.main a{padding:.4rem .22rem;font-size:.76rem}}
+/* видео-ссылки под статьями */
+.vlabel{margin:.9rem 0 .3rem;font-weight:600;font-size:.92rem}
+ul.vlinks{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.vbtn{display:inline-block;min-height:44px;line-height:1.2;padding:.75rem .9rem;border-radius:10px;border:1px solid var(--accent);color:var(--accent);background:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
+.vbtn:hover{background:var(--accent);color:var(--accent-ink)}
+.vbtn:focus-visible{outline:3px solid #f2b705;outline-offset:2px}
